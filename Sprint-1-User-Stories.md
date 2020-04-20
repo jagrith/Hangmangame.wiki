@@ -9,7 +9,8 @@ Description:
 When the game is opened, the player should be able to play Hangman.
 
 
-**User Story 2** 
+**User Story 2**
+ 
 As a player, I want to able to input alphabets to start guess the correct word. 
 
 Acceptance criteria:
@@ -20,6 +21,7 @@ Players are able to type out the alphabet and hit enter to see if they guessed c
 The dash
 
 **User Story 3**
+
 As a Player, I want to to able to see the correct guessed alphabet 
 
 Acceptance criteria:
