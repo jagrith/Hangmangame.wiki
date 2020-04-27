@@ -1,4 +1,4 @@
-User Story 1
+**User Story 1**
 
 As an Admin, I want the game to generate words from a file that I set up.  
 
@@ -6,7 +6,7 @@ Acceptance criteria: A new word is generated every time a player starts a new ga
 
 Description: Players will not have to worry about having to manually input words, and start guessing the that is randomly generated for them. 
 
-User Story 2
+**User Story 2**
 
 As a Player, I want to see some interactions using the GUI, so that I don’t feel bored.
 
@@ -14,7 +14,7 @@ Acceptance criteria: The player should be able to see the hangman picture develo
 
 Description: Using GUI would make the player want to play the game again and again.
 
-User Story 5
+**User Story 3**
 
 As a player, I want to know if the guessed word is correct or not, so that I can start a new game or end the game
 
