@@ -1,6 +1,6 @@
 **User Story 1**
 
-As an Admin, I want the game to generate words from a file that I set up.  
+As an Admin, I want the game to generate words from a file that I set up so that a random word is generated. 
 
 Acceptance criteria: A new word is generated every time a player starts a new game. 
 
