@@ -11,18 +11,18 @@ When the game is opened, the player should be able to play Hangman.
 
 **User Story 2**
  
-As a player, I want to able to input alphabets to start guess the correct word. 
+As a player, I want to able to input alphabets to start guessing the correct word, so that I can play the game correctly
 
 Acceptance criteria:
-Player should be able to manually type in their guesses. 
+The player should be able to manually type in their guesses. 
 
 Description:
-Players are able to type out the alphabet and hit enter to see if they guessed correct alphabet in the word. 
+Players are able to type out the alphabet and hit enter to see if they guessed the correct alphabet in the word. 
 The dash
 
 **User Story 3**
 
-As a Player, I want to to able to see the correct guessed alphabet 
+As a Player, I want to able to see the correct guessed alphabet so that I know what alphabets I guessed
 
 Acceptance criteria:
 If the correct alphabet is guessed the dashes can be filled. 
